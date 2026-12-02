@@ -49,21 +49,6 @@
         <div class="welcome-panel">
           <strong>Neighbors. Community. Home.</strong>
           <span>Crystal Key Homeowners Association · Palm Beach County, Florida</span>
-          <div class="welcome-gallery" aria-label="Scenes from the Crystal Key community">
-            <button class="gallery-photo" type="button" aria-pressed="false">
-              <img src="images/ck-sign.jpg" alt="Crystal Key sign">
-            </button>
-            <button class="gallery-photo" type="button" aria-pressed="false">
-              <img src="images/CrystalKeyLake.jpg" alt="Crystal Key Pool">
-            </button>
-            <button class="gallery-photo" type="button" aria-pressed="false">
-              <img src="images/CrystalKeyPool.jpg" alt="A broad view of the pond and landscaped shoreline">
-            </button>
-            <button class="gallery-photo" type="button" aria-pressed="false">
-              <img src="images/fl-map-red.jpg" alt="Florida Map with Boynton Beach highlighted.">
-            </button>
-          </div>
-          <span class="gallery-hint">Select a photo to enlarge it. Select it again to restore its size.</span>
         </div>
       </div>
     </section>
@@ -87,22 +72,23 @@
         <div class="announcement-grid">
           <article class="announcement">
             <div class="date">December 2, 2026</div>
-            <h3>Pool Update</h3>
-            <p>Our pool is open for community use. Thank you for your patiences.
-              <br>
-              The pool is open daily from sunup to sunset.
-            </p>
-          </article>
-          <article class="announcement">
-            <div class="date">December 2, 2026</div>
             <h3>Board of Directors Meeting</h3>
-            <p>Our next Board of Directors meeting is tentatively scheduled for late January or early February, 2027. Further details and a formal agenda will follow closer to the date. </p>
+            <p>Our next Board of Directors meeting is tentatively scheduled for late January or early February, 2027. Further details and a formal agenda will follow closer to the date.</p>
           </article>
           <article class="announcement">
             <div class="date">December 2, 2026</div>
             <h3>Please Check the Resident Portal</h3>
             <p>Please login to the Resident Portal for community news and more.</p>
           </article>
+          <article class="announcement">
+            <div class="date">December 2, 2026</div>
+            <h3>Pool Update</h3>
+            <p>Our pool is open for community use. Thank you for your patience.
+              <br>
+              The pool is open daily from sunup to sunset.
+            </p>
+          </article>
+
         </div>
       </div>
     </section>
@@ -149,24 +135,5 @@
       <span>Palm Beach County, Florida</span>
     </div>
   </footer>
-
-  <script>
-    document.querySelectorAll(".gallery-photo").forEach((photo) => {
-      photo.addEventListener("click", () => {
-        const expand = !photo.classList.contains("is-enlarged");
-        document.querySelectorAll(".gallery-photo").forEach((item) => {
-          item.classList.remove("is-enlarged");
-          item.setAttribute("aria-pressed", "false");
-        });
-        if (expand) {
-          photo.classList.add("is-enlarged");
-          photo.setAttribute("aria-pressed", "true");
-        }
-      });
-    });
-    const year = document.getElementById("year");
-    if (year) year.textContent = new Date().getFullYear();
-  </script>
-
 </body>
 </html>
